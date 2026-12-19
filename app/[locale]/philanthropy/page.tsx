@@ -3,7 +3,6 @@ import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
-import { ShopCallout } from "@/components/ShopCallout";
 import { buildPageMetadata } from "@/lib/seo";
 import nbc5Logo from "./assets/nbc5-logo.webp";
 import nbc5LogoDark from "./assets/nbc5-logo-dark.webp";
@@ -11,6 +10,7 @@ import insiderLogo from "./assets/insider-logo.svg";
 import wsjLogo from "./assets/wsj-logo.svg";
 import forbesLogo from "./assets/forbes-logo.svg";
 import copLogo from "./assets/cop.webp";
+import sevenDaysLogo from "./assets/seven-days-logo.webp";
 import nityaPhoto from "./assets/nitya.webp";
 import joshPhoto from "./assets/josh.webp";
 import augiePhoto from "./assets/augie.webp";
@@ -85,6 +85,11 @@ const additionalSupportersRU = [
 
 const pressLogos = [
   {
+    href: "https://www.sevendaysvt.com/news/education-news/at-hack-club-in-burlington-teens-make-cool-stuff-using-big-techs-money/",
+    src: sevenDaysLogo,
+    alt: "Seven Days",
+  },
+  {
     href: "https://www.mynbc5.com/article/nbc5-in-depth-burlingtons-hack-club-inspires-teens-to-build-with-artificial-intelligence/73375621",
     src: nbc5Logo,
     darkSrc: nbc5LogoDark,
@@ -114,6 +119,10 @@ const pressLogos = [
 ];
 
 const form990 = [
+  {
+    year: "2025",
+    href: "https://cdn.hackclub.com/01a2809a-ee9e-7718-9bec-4b3f28aeabc9/990-2025.pdf",
+  },
   {
     year: "2024",
     href: "https://cdn.hackclub.com/019c4366-66a7-7b57-8103-5d7731c114d3/812908499_2024_202533219349309698_990.pdf",
@@ -346,10 +355,6 @@ export default async function PhilanthropyPage({ params }: Props) {
         </div>
       </section>
 
-      <section className="philanthropy-shell philanthropy-section">
-        <ShopCallout campaign="philanthropy_page" />
-      </section>
-
       <section className="philanthropy-shell philanthropy-section philanthropy-section--light">
         <div className="philanthropy-section__header">
           <p className="philanthropy-kicker philanthropy-kicker--dark">{t("communityKicker")}</p>
@@ -522,7 +527,6 @@ export default async function PhilanthropyPage({ params }: Props) {
                 </a>
               ))}
             </div>
-            <p className="philanthropy-caption philanthropy-caption--dark">{t("form990Pending")}</p>
           </div>
 
           <div>
@@ -583,7 +587,7 @@ export default async function PhilanthropyPage({ params }: Props) {
         </div>
       </section>
 
-      <div style={{ textAlign: "center", margin: "56px 0" }}>
+      <div className="philanthropy-download">
         <a
           href="https://cdn.hackclub.com/01a0b07d-cc54-72c9-8ada-e534cbbd85b5/hack-club-philanthropy.pdf"
           className="philanthropy-btn philanthropy-btn--red"
@@ -598,6 +602,16 @@ export default async function PhilanthropyPage({ params }: Props) {
       <Footer />
 
       <style>{`
+        .philanthropy-download {
+          text-align: center;
+          margin: 56px 0;
+          padding: 0 16px;
+        }
+
+        .philanthropy-download .philanthropy-btn {
+          width: auto;
+        }
+
         .philanthropy-btn--red {
           background: var(--red) !important;
           color: var(--paper) !important;
@@ -1131,7 +1145,7 @@ export default async function PhilanthropyPage({ params }: Props) {
         .philanthropy-press {
           margin-top: 28px;
           display: grid;
-          grid-template-columns: repeat(5, minmax(0, 1fr));
+          grid-template-columns: repeat(6, minmax(0, 1fr));
           gap: 18px;
           align-items: center;
         }
@@ -1142,7 +1156,7 @@ export default async function PhilanthropyPage({ params }: Props) {
           align-items: center;
           justify-content: center;
           border-radius: 18px;
-          padding: 18px;
+          padding: 24px 28px;
           background: var(--surface);
           border: 1px solid var(--border);
           box-shadow: 0 14px 30px rgba(91, 52, 18, 0.08);
@@ -1150,8 +1164,9 @@ export default async function PhilanthropyPage({ params }: Props) {
         }
 
         .philanthropy-press img {
-          max-width: 170px;
-          max-height: 56px;
+          max-width: min(150px, 88%);
+          max-height: 50px;
+          width: auto;
           height: auto;
           object-fit: contain;
         }

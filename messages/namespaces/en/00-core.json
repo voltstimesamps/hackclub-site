@@ -62,6 +62,7 @@
     "safeguarding": "Safeguarding Policy",
     "privacy": "Privacy & Terms",
     "copyright": "© {year} Hack Club. Registered under",
+    "language": "Language",
     "hackFoundation": "The Hack Foundation",
     "nonprofit": ", a 501(c)(3) nonprofit (EIN: 81-2908499).",
     "commit": "Commit {sha}",
@@ -116,10 +117,10 @@
     "joiningHcbBody1": "Got an idea for a hackathon, club, or event? HCB gives your team the financial tools to accept donations, manage money, and operate under a real 501(c)(3) umbrella — no paperwork nightmare.",
     "joiningHcbBody2": "Already used by 700+ teenager-led teams running world-class events",
     "joiningHcbCta": "Start fundraising",
-    "joiningClubsTitle": "1,500+ in-person clubs",
-    "joiningClubsBody1": "There are Hack Clubs at high schools all over the world. Each one is a place where you build real projects from day one — no boring lectures, no prerequisites.",
-    "joiningClubsBody2": "Find one near you, or start your own and we'll help you get it off the ground.",
-    "joiningClubsCta": "Start or find a club",
+    "joiningClubsTitle": "400+ in-person clubs",
+    "joiningClubsBody1": "There are Hack Clubs at high schools all over the world! Each one, a place where you can make real projects with little to no experience! - no boring lectures, just you building.",
+    "joiningClubsBody2": "Start your own today!",
+    "joiningClubsCta": "Start a club",
     "joiningPerksTitle": "Free stuff, just for joining",
     "joiningPerksBody": "GitHub Education, Brilliant Premium, and a bunch more — all unlocked just by being part of Hack Club. No catch, no cost.",
     "joiningPerksCta": "See all perks",
@@ -347,13 +348,6 @@
     "contactCollegeTitle": "Chief of Staff, Programs",
     "getInTouch": "Get in touch",
     "contactEither": "High school or college credit"
-  },
-  "Shop": {
-    "wordmarkAlt": "Hack Club Shop",
-    "title": "You raised a <red>Hack Clubber.</red>",
-    "body": "Every item in the Hack Club Shop is our thank-you for a donation, and every donation goes straight to the teenagers who build, ship, and dream at Hack Club.",
-    "cta": "Back a teenager →",
-    "caption": "501(c)(3) nonprofit · tax-deductible above the gift's value"
   },
   "OpenSource": {
     "metaTitle": "Open Source — Hack Club",
